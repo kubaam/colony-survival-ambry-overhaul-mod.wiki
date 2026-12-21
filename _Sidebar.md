@@ -11,6 +11,7 @@
 - [Working Buildings](Working-Buildings)
 - [Adaptive Crafting](Adaptive-Crafting)
 - [Colony Life](Colony-Life)
+- [Story](Story)
 - [Colony Saga](Colony-Saga)
 - [Defence and AI](Defence-and-AI)
 - [Better Picture](Better-Picture)

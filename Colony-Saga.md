@@ -1,5 +1,7 @@
 # Colony Saga
 
+The top of the screen shows the current chapter of the [Story](Story).
+
 Open it with Inventory → Colony → **Colony Saga**. The row above the button shows the colony title and how many milestones are done.
 
 ## Title
