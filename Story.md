@@ -15,7 +15,13 @@ Every chapter opens with a short text in the chat and asks for three things your
 | 7. Steam and Spark | 1. Steam, 3. Electricity, 1 wonder | a Challenge Trophy |
 | 8. The World Fair | World Fair, all 4 wonders, 250 colonists | 3 Challenge Trophies |
 
-After chapter 8 an epilogue closes the story. Seasons, blood moons, hunts, expeditions and milestones go on.
+After chapter 8 an epilogue closes the story, and the **legends** begin. They never end, and each one asks for more:
+
+| Legend | Colonists | Blood moons without losses | Monsters fallen | Reward |
+|---|---|---|---|---|
+| 1 | 300 | 3 | 3,000 | 250 points, 60 steel ingots |
+| 2 | 350 | 5 | 6,000 | 250 points, 2 Challenge Trophies |
+| n | 250 + 50 n | 1 + 2 n | 3,000 n | alternates |
 
 ## Existing worlds
 A world that is already further along gets the chapters it has lived through in one message, with all their points and gifts, and continues with the first chapter it has not finished.
