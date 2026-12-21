@@ -18,4 +18,4 @@
 
 | | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/kubaam/ambry-colonists/main/docs/images/furniture.jpg" alt="Furniture"> | <img src="https://raw.githubusercontent.com/kubaam/ambry-colonists/main/docs/images/crops.jpg" alt="Crops"> |
+| <img src="https://raw.githubusercontent.com/kubaam/colony-survival-ambry-overhaul-mod/main/docs/images/furniture.jpg" alt="Furniture"> | <img src="https://raw.githubusercontent.com/kubaam/colony-survival-ambry-overhaul-mod/main/docs/images/crops.jpg" alt="Crops"> |

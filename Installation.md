@@ -6,7 +6,7 @@
 
 ## Steps
 1. **Close the game and any server.** Files that are in use cannot be replaced.
-2. Download `AmbryColonists.zip` from the [latest release](https://github.com/kubaam/ambry-colonists/releases/latest).
+2. Download `AmbryColonists.zip` from the [latest release](https://github.com/kubaam/colony-survival-ambry-overhaul-mod/releases/latest).
 3. Unzip it so you get `Colony Survival/gamedata/mods/AmbryColonists/`. The folder must contain `modInfo.json` directly, not inside another folder.
 4. **Optional:** run `ZAPNOUT-LEPSI-OBRAZ.cmd` in that folder to enable the [Better Picture](Better-Picture) add-on.
 5. Start the game and load any world.

@@ -19,4 +19,4 @@
 - [Building from Source](Building-from-Source)
 - [Changelog](Changelog)
 
-[⬇ Download](https://github.com/kubaam/ambry-colonists/releases/latest)
+[⬇ Download](https://github.com/kubaam/colony-survival-ambry-overhaul-mod/releases/latest)

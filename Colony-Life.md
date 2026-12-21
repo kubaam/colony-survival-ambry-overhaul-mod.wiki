@@ -11,7 +11,7 @@ Up to three orders at a time ask for goods your colony can make. Deliver them fo
 One order in four is a rush order, marked with **!** and the hours left: a smaller amount within 24 hours, for double points.
 
 ## Random day events
-A good harvest, an old treasure, a feast (everyone walks 15 % faster for 8 hours), visitors who praise the colony, a meteorite with iron ore, rats in the stockpile, an abandoned wagon with stone and planks, travelling musicians, a clay pit, hunters with leather, or pilgrims who buy meals for gold. Events can be switched off for the whole world.
+A good harvest, an old treasure, a feast (everyone walks 15 % faster for 8 hours), visitors who praise the colony, a meteorite with iron ore, rats in the stockpile, an abandoned wagon with stone and planks, travelling musicians, a clay pit, hunters with leather, or pilgrims who buy meals for gold. About a third of the events belong to the season: spring rain and storks, summer swims and wild strawberries, autumn harvest bread and leaf bonfires, winter snowball fights and hunting in the snow. Events can be switched off for the whole world.
 
 ## Caravans
 Caravans pass by with gifts or with a trade offer you accept on this screen.

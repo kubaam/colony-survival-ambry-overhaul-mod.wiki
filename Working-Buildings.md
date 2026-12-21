@@ -1,6 +1,6 @@
 # Working Buildings
 
-<img src="https://raw.githubusercontent.com/kubaam/ambry-colonists/main/docs/images/buildings_icons.png" alt="Automatic crossbow, infirmary, weapon rack, tool cart, travel stone" width="100%">
+<img src="https://raw.githubusercontent.com/kubaam/colony-survival-ambry-overhaul-mod/main/docs/images/buildings_icons.png" alt="Automatic crossbow, infirmary, weapon rack, tool cart, travel stone" width="100%">
 
 These blocks have a real effect as soon as you place them. Inventory → Colony → **Buildings** lists the ones you have and what each did so far.
 

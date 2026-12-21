@@ -52,11 +52,14 @@ Send one expedition at a time. It costs meals (a quarter of your colonists, at l
 
 The amount grows with the colony.
 
+## Mornings
+After 07:12 one chat message sums up the morning: the result of the night hunt, the next hunt, a new season, grey weather and a blood moon warning.
+
 ## Chronicle
 The Saga screen keeps the last six big moments with their colony day: milestones, blood moons, expeditions, feasts, new seasons, wonders and passed challenges.
 
 ## Milestones
-Twenty-two milestones pay colony points and a gift once each:
+Twenty-two milestones pay colony points and a gift once each. The screen shows the closest one with its progress:
 
 - **Population:** 20, 50, 100, 200, 400 colonists
 - **Days:** 7, 30, 100

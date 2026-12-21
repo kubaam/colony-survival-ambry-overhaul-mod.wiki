@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/kubaam/ambry-colonists/main/docs/images/furniture.jpg" alt="Furniture and job blocks" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kubaam/colony-survival-ambry-overhaul-mod/main/docs/images/furniture.jpg" alt="Furniture and job blocks" width="100%"></p>
 
 # Ambry Colonists wiki
 
@@ -22,4 +22,4 @@
 | [Better Picture](Better-Picture) | Optional client add-on: sky, light, grass, sounds, FPS counter |
 | [Building from Source](Building-from-Source) | How the models, clips and DLLs are generated |
 
-Download the latest version from the **[releases page](https://github.com/kubaam/ambry-colonists/releases/latest)**.
+Download the latest version from the **[releases page](https://github.com/kubaam/colony-survival-ambry-overhaul-mod/releases/latest)**.

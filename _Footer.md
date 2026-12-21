@@ -1,1 +1,1 @@
-Ambry Colonists is an unofficial fan mod for Colony Survival, which is made by Pipliz. · [Repository](https://github.com/kubaam/ambry-colonists) · [Download](https://github.com/kubaam/ambry-colonists/releases/latest)
+Ambry Colonists is an unofficial fan mod for Colony Survival, which is made by Pipliz. · [Repository](https://github.com/kubaam/colony-survival-ambry-overhaul-mod) · [Download](https://github.com/kubaam/colony-survival-ambry-overhaul-mod/releases/latest)
