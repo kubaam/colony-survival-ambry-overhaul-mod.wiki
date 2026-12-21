@@ -1,0 +1,21 @@
+# Colony Life
+
+Open it with Inventory → Colony → **Colony Life**.
+
+## Orders
+Up to three orders at a time ask for goods your colony can make. Deliver them for colony points; a new order arrives during the day. Orders only ask for items below the limits you set.
+
+## Random day events
+A good harvest, an old treasure, a feast (everyone walks 15 % faster for 8 hours), visitors who praise the colony, a meteorite with iron ore, or rats in the stockpile. Events can be switched off for the whole world.
+
+## Caravans
+Caravans pass by with gifts or with a trade offer you accept on this screen.
+
+## Night challenges
+Opt in, and an extra wave sets out for the colony at 20:30. Pass it without losses for colony points, a gift for the stockpile and a **Challenge Trophy**, a block that cannot be made any other way.
+
+## Wonders
+Four wonders: **Wishing Well**, **Copper Fountain**, **Golden Founder** and **Steel Clock**. The first of each gives **100 colony points** and makes everyone walk **2 % faster for good**.
+
+## Night forecast
+The screen estimates tonight's attack and whether your guards can hold it.

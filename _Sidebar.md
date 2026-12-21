@@ -1,0 +1,21 @@
+**[Home](Home)**
+
+**Getting started**
+- [Installation](Installation)
+- [Multiplayer](Multiplayer)
+- [FAQ](FAQ)
+
+**Gameplay**
+- [Colonists and Animations](Colonists-and-Animations)
+- [Industrial Era](Industrial-Era)
+- [Working Buildings](Working-Buildings)
+- [Adaptive Crafting](Adaptive-Crafting)
+- [Colony Life](Colony-Life)
+- [Defence and AI](Defence-and-AI)
+- [Better Picture](Better-Picture)
+
+**Development**
+- [Building from Source](Building-from-Source)
+- [Changelog](Changelog)
+
+[⬇ Download](https://github.com/kubaam/ambry-colonists/releases/latest)
