@@ -17,6 +17,7 @@
 | [Working Buildings](Working-Buildings) | Crossbow, infirmary, weapon rack, tool cart, scarecrow, market stall, travel stones |
 | [Adaptive Crafting](Adaptive-Crafting) | How the colony decides what to make first |
 | [Colony Life](Colony-Life) | Orders, events, caravans, challenges, wonders |
+| [Colony Saga](Colony-Saga) | Title, seasons, blood moons, expeditions, milestones |
 | [Defence and AI](Defence-and-AI) | Target choice, alarm, morning advisor |
 | [Better Picture](Better-Picture) | Optional client add-on: sky, light, grass, sounds, FPS counter |
 | [Building from Source](Building-from-Source) | How the models, clips and DLLs are generated |
