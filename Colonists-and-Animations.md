@@ -3,7 +3,7 @@
 ## People
 - Male and female colonists in several builds, with their own faces and hair.
 - **Every job has its own outfit** and hand tool, so you can tell the cook, smith, farmer or guard apart at a glance.
-- Czech first names for colonists.
+- **English names** by default. For Czech names set `"language": "cs"` in `gamedata/mods/AmbryColonists/names.json` on the server and restart it. Names you typed yourself never change.
 
 ## Work clips
 - Chopping, hammering, harvesting, planting, cooking and shooting each have their own clip.

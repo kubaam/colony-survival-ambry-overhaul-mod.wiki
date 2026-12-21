@@ -26,3 +26,6 @@ Run `ZAPNOUT-LEPSI-OBRAZ.cmd` with the game closed. See [Better Picture](Better-
 
 **Can I remove the mod?**
 Yes, but back up your world first: industrial-era blocks stop working without it.
+
+**Can colonists have Czech names?**
+Yes. Set `"language": "cs"` in `gamedata/mods/AmbryColonists/names.json` on the server and restart it. Names you typed yourself never change.
