@@ -27,6 +27,15 @@ Every season lasts 7 in-game days, in the order spring, summer, autumn, winter. 
 ## Night hunt
 After a night with at least 10 fallen monsters, the morning sets a hunt for the next night: about 15 % more than last night. Reach it and the next morning pays colony points and a gift.
 
+## Weather
+Each day has its weather: clear, cloudy, overcast (rain, or snow in winter) or a morning fog that lifts by ten. Summers are mostly clear, winters often grey. The morning message tells you when it is overcast or foggy. With the picture add-on the sky follows it: more clouds, denser haze and flatter colours on grey days.
+
+## Seasons in the picture add-on
+The picture changes with the season: fresh and full of flowers in spring, warm in summer, golden grass in autumn, and pale, frosted grass with cooler colours in winter.
+
+## Feasts
+Hold a feast from the Saga screen: it costs meals (half your colonists, at least 20 and at most 150), makes everybody walk 15 % faster for 8 hours and gives 10 colony points. One feast every 48 hours.
+
 ## Blood moon
 The last day of every week has a blood moon, for colonies of 20 colonists or more. You get a warning in the morning. At 21:00 a big extra wave sets out, about half of what your night guards can handle, and it grows a little with every blood moon you pass.
 
@@ -43,8 +52,11 @@ Send one expedition at a time. It costs meals (a quarter of your colonists, at l
 
 The amount grows with the colony.
 
+## Chronicle
+The Saga screen keeps the last six big moments with their colony day: milestones, blood moons, expeditions, feasts, new seasons, wonders and passed challenges.
+
 ## Milestones
-Twenty-one milestones pay colony points and a gift once each:
+Twenty-two milestones pay colony points and a gift once each:
 
 - **Population:** 20, 50, 100, 200, 400 colonists
 - **Days:** 7, 30, 100
@@ -55,6 +67,7 @@ Twenty-one milestones pay colony points and a gift once each:
 - **Blood moons without losses:** 1, 5
 - **Expeditions:** 5
 - **Night hunts done:** 7
+- **Feasts held:** 5
 - **One night:** 150 monsters
 
 Existing worlds start counting days, monsters and losses when you first load them with 1.10.0. Population and discoveries count right away.

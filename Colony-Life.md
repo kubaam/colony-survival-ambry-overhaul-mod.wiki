@@ -7,6 +7,9 @@ Open it with Inventory → Colony → **Colony Life**.
 ## Orders
 Up to three orders at a time ask for goods your colony can make. Deliver them for colony points; a new order arrives during the day. Orders only ask for items below the limits you set.
 
+## Rush orders
+One order in four is a rush order, marked with **!** and the hours left: a smaller amount within 24 hours, for double points.
+
 ## Random day events
 A good harvest, an old treasure, a feast (everyone walks 15 % faster for 8 hours), visitors who praise the colony, a meteorite with iron ore, rats in the stockpile, an abandoned wagon with stone and planks, travelling musicians, a clay pit, hunters with leather, or pilgrims who buy meals for gold. Events can be switched off for the whole world.
 
