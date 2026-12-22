@@ -7,6 +7,11 @@ These blocks have a real effect as soon as you place them. Inventory → Colony 
 | Building | Effect | Made by |
 |---|---|---|
 | **Automatic Crossbow** | Shoots by itself up to 18 blocks, no colonist needed. Takes copper arrows from the stockpile. | Fletcher |
+| **Ballista** | Shoots up to 26 blocks for 250 damage every 8 s and hits up to 3 zombies next to the target for half. Takes crossbow bolts. | Clockmaker |
+| **Tesla Coil** | Lightning at up to 4 zombies within 14 blocks, 350 damage each, every 5 s. One battery lasts 20 discharges. | Electrician |
+| **Smoke Brazier** | Zombies within 9 blocks walk 40 % slower. Burns one bundle of smoke herbs a minute, only while zombies are near. | Herbalist |
+| **Tavern** | At 18:00 pours one beer per ten colonists (30 per tavern at most): 3 points each, and everybody walks 8 % faster until 8:00. | Job Block Crafter |
+| **Notice Board** | Right-click it to open Colony Life. | Job Block Crafter |
 | **Infirmary** | Heals colonists and players within 12 blocks. | Tailor |
 | **Weapon Rack** | Guards within 6 blocks deal 25 % more damage. | Coppersmith |
 | **Tool Cart** | Workshops within 6 blocks have a 15 % chance of an extra product. | Coppersmith |
